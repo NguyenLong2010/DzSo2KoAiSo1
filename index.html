@@ -6,108 +6,124 @@
   <title>Ôn Thi Trắc Nghiệm Lịch Sử 11 — Đề Cương Cuối Học Kì I</title>
   <style>
     :root {
-      --color-primary: #1E3A5F;
-      --color-primary-hover: #152C4A;
-      --color-primary-soft: #EBF1F8;
+      /* Light Mode: Giấy thi ấm mắt & Bảng xanh học đường */
+      --color-primary: #1B4D3E;
+      --color-primary-hover: #133A2E;
+      --color-primary-soft: #E8F1ED;
       --color-on-primary: #FFFFFF;
 
-      --color-secondary: #334155;
-      --color-accent: #B45309;
-      --color-accent-soft: #FEF3C7;
-      --color-accent-border: #F59E0B;
+      --color-topbar-bg: #1B4D3E;
+      --color-topbar-border: #12362B;
+      --color-topbar-ink: #FFFFFF;
+      --color-topbar-muted: #D5E5DF;
+      --color-topbar-pill-bg: rgba(255, 255, 255, 0.12);
+      --color-topbar-pill-active: #FFFDF8;
+      --color-topbar-pill-active-ink: #1B4D3E;
 
-      --color-bg: #F8FAFC;
-      --color-surface: #FFFFFF;
-      --color-surface-subtle: #F1F5F9;
-      --color-muted: #E9EEF5;
-      --color-ink: #0F172A;
-      --color-ink-secondary: #334155;
-      --color-ink-muted: #475569;
-      --color-border: #CBD5E1;
-      --color-border-light: #E2E8F0;
+      --color-accent: #9A3412;
+      --color-accent-gold: #A16207;
+      --color-red-ink: #B91C1C;
 
-      --color-success: #047857;
-      --color-success-solid: #059669;
-      --color-success-bg: #ECFDF5;
-      --color-success-border: #10B981;
+      --color-bg: #F2EEE4;
+      --color-surface: #FFFDF8;
+      --color-surface-subtle: #EAE4D7;
+      --color-muted: #E3DCCB;
+      --color-ink: #1C1917;
+      --color-ink-secondary: #3D3832;
+      --color-ink-muted: #615A50;
+      --color-border: #D5CCB8;
+      --color-border-strong: #B0A58E;
+      --color-border-light: #E6DFD1;
+
+      --color-success: #166534;
+      --color-success-solid: #166534;
+      --color-success-bg: #EDF8F0;
+      --color-success-border: #2E7D4F;
 
       --color-danger: #B91C1C;
-      --color-danger-solid: #DC2626;
-      --color-danger-bg: #FEF2F2;
-      --color-danger-border: #EF4444;
+      --color-danger-solid: #B91C1C;
+      --color-danger-bg: #FDF2F2;
+      --color-danger-border: #DC2626;
 
-      --color-warn: #B45309;
-      --color-warn-solid: #B45309;
-      --color-warn-bg: #FFFBEB;
-      --color-warn-border: #F59E0B;
+      --color-warn: #92400E;
+      --color-warn-solid: #A16207;
+      --color-warn-bg: #FEF9E7;
+      --color-warn-border: #CA8A04;
 
-      --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      --font-serif: Georgia, "Times New Roman", serif;
+      --passage-bg: #FAF5E8;
+      --passage-border: #CFC4AE;
+      --badge-code-border: #1B4D3E;
+      --success-pill-border: #A7D7B8;
+      --warn-pill-border: #E9D08A;
+      --danger-pill-border: #F2B8B5;
 
-      --radius-sm: 6px;
-      --radius-md: 10px;
-      --radius-lg: 14px;
-      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
-      --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
-      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
-      --ring: 0 0 0 3px rgba(30, 58, 95, 0.28);
-      --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
-      --topbar-bg: rgba(255, 255, 255, 0.96);
-      --passage-bg: #FCFBF8;
-      --passage-border: #E2DDD2;
-      --badge-code-border: #C6D7EB;
-      --success-pill-border: #A7F3D0;
-      --warn-pill-border: #FDE68A;
-      --danger-pill-border: #FECACA;
+      --font-sans: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-serif: "Times New Roman", Georgia, Cambria, serif;
+
+      --radius-xs: 3px;
+      --radius-sm: 5px;
+      --radius-md: 7px;
+      --shadow-paper: 0 1px 3px rgba(28, 25, 23, 0.08);
+      --shadow-modal: 0 10px 28px rgba(28, 25, 23, 0.24);
+      --ring: 0 0 0 3px rgba(27, 77, 62, 0.32);
+      --transition-fast: 140ms ease;
     }
 
     [data-theme="dark"] {
-      --color-primary: #60A5FA;
-      --color-primary-hover: #93C5FD;
-      --color-primary-soft: rgba(96, 165, 250, 0.16);
-      --color-on-primary: #0B1220;
+      /* Dark Mode: Bảng đen & Đèn bàn học đêm */
+      --color-primary: #6CC29B;
+      --color-primary-hover: #85D1AE;
+      --color-primary-soft: rgba(108, 194, 155, 0.15);
+      --color-on-primary: #0F1A15;
 
-      --color-secondary: #CBD5E1;
-      --color-accent: #F59E0B;
-      --color-accent-soft: rgba(245, 158, 11, 0.16);
-      --color-accent-border: #F59E0B;
+      --color-topbar-bg: #13201B;
+      --color-topbar-border: #2B3E36;
+      --color-topbar-ink: #F2EFE9;
+      --color-topbar-muted: #B6C7BF;
+      --color-topbar-pill-bg: rgba(255, 255, 255, 0.08);
+      --color-topbar-pill-active: #6CC29B;
+      --color-topbar-pill-active-ink: #0F1A15;
 
-      --color-bg: #0B1120;
-      --color-surface: #111827;
-      --color-surface-subtle: #1E293B;
-      --color-muted: #1E293B;
-      --color-ink: #F1F5F9;
-      --color-ink-secondary: #CBD5E1;
-      --color-ink-muted: #94A3B8;
-      --color-border: #334155;
-      --color-border-light: #1F2937;
+      --color-accent: #E7A95A;
+      --color-accent-gold: #E5C065;
+      --color-red-ink: #F87171;
 
-      --color-success: #34D399;
-      --color-success-solid: #047857;
-      --color-success-bg: rgba(16, 185, 129, 0.14);
-      --color-success-border: #10B981;
+      --color-bg: #121715;
+      --color-surface: #1A221F;
+      --color-surface-subtle: #222C28;
+      --color-muted: #26322D;
+      --color-ink: #F1EEE7;
+      --color-ink-secondary: #D4CFC4;
+      --color-ink-muted: #A39D90;
+      --color-border: #33403B;
+      --color-border-strong: #4A5B54;
+      --color-border-light: #26312D;
+
+      --color-success: #5EE094;
+      --color-success-solid: #166534;
+      --color-success-bg: rgba(34, 197, 94, 0.13);
+      --color-success-border: #2E8B57;
 
       --color-danger: #F87171;
-      --color-danger-solid: #B91C1C;
-      --color-danger-bg: rgba(239, 68, 68, 0.15);
-      --color-danger-border: #EF4444;
+      --color-danger-solid: #991B1B;
+      --color-danger-bg: rgba(239, 68, 68, 0.14);
+      --color-danger-border: #DC2626;
 
-      --color-warn: #FBBF24;
-      --color-warn-solid: #B45309;
-      --color-warn-bg: rgba(245, 158, 11, 0.15);
-      --color-warn-border: #F59E0B;
+      --color-warn: #FACC15;
+      --color-warn-solid: #854D0E;
+      --color-warn-bg: rgba(234, 179, 8, 0.13);
+      --color-warn-border: #CA8A04;
 
-      --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
-      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.45);
-      --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.6);
-      --ring: 0 0 0 3px rgba(96, 165, 250, 0.45);
-      --topbar-bg: rgba(17, 24, 39, 0.94);
-      --passage-bg: #172033;
-      --passage-border: #334155;
-      --badge-code-border: rgba(96, 165, 250, 0.35);
-      --success-pill-border: rgba(52, 211, 153, 0.38);
-      --warn-pill-border: rgba(251, 191, 36, 0.38);
-      --danger-pill-border: rgba(248, 113, 113, 0.38);
+      --passage-bg: #161E1B;
+      --passage-border: #3A4943;
+      --badge-code-border: #6CC29B;
+      --success-pill-border: rgba(94, 224, 148, 0.36);
+      --warn-pill-border: rgba(250, 204, 21, 0.36);
+      --danger-pill-border: rgba(248, 113, 113, 0.36);
+
+      --shadow-paper: 0 1px 4px rgba(0, 0, 0, 0.38);
+      --shadow-modal: 0 12px 32px rgba(0, 0, 0, 0.65);
+      --ring: 0 0 0 3px rgba(108, 194, 155, 0.42);
     }
 
     *, *::before, *::after {
@@ -124,7 +140,7 @@
       font-family: var(--font-sans);
       background-color: var(--color-bg);
       color: var(--color-ink);
-      line-height: 1.6;
+      line-height: 1.62;
       font-size: 16px;
       -webkit-font-smoothing: antialiased;
     }
@@ -143,67 +159,23 @@
     }
 
     button:focus-visible,
-    a:focus-visible,
-    input:focus-visible {
+    a:focus-visible {
       outline: none;
       box-shadow: var(--ring);
     }
 
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    /* Top Navigation Bar */
+    /* ===== TOPBAR: Thanh bảng xanh học đường ===== */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: var(--topbar-bg);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--color-border);
-      box-shadow: var(--shadow-xs);
-    }
-
-    .topbar-controls {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .theme-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      min-height: 40px;
-      padding: 0 12px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--color-border);
-      background: var(--color-surface-subtle);
-      color: var(--color-ink);
-      font-size: 13px;
-      font-weight: 600;
-      white-space: nowrap;
-      transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
-    }
-
-    .theme-btn:hover {
-      border-color: var(--color-primary);
-      color: var(--color-primary);
-      background: var(--color-primary-soft);
+      background: var(--color-topbar-bg);
+      color: var(--color-topbar-ink);
+      border-bottom: 3px solid var(--color-accent-gold);
     }
 
     .topbar-inner {
-      max-width: 1280px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 10px 20px;
       display: flex;
@@ -216,43 +188,45 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
       min-width: 0;
     }
 
     .brand-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius-md);
-      background: var(--color-primary);
-      color: var(--color-on-primary);
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: var(--color-topbar-ink);
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
 
-    .brand-text {
-      min-width: 0;
-    }
-
     .brand-title {
       margin: 0;
       font-size: 16px;
       font-weight: 700;
-      color: var(--color-primary);
-      letter-spacing: -0.01em;
+      color: var(--color-topbar-ink);
       line-height: 1.25;
     }
 
     .brand-subtitle {
-      margin: 0;
+      margin: 1px 0 0;
       font-size: 12.5px;
-      color: var(--color-ink-muted);
+      color: var(--color-topbar-muted);
       line-height: 1.3;
     }
 
-    /* Exam Code Selector */
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
     .code-selector-wrap {
       display: flex;
       align-items: center;
@@ -263,147 +237,214 @@
     .code-label {
       font-size: 13px;
       font-weight: 600;
-      color: var(--color-ink-muted);
-      margin-right: 2px;
+      color: var(--color-topbar-muted);
     }
 
     .code-pills {
       display: inline-flex;
-      background: var(--color-surface-subtle);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-md);
+      background: var(--color-topbar-pill-bg);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-sm);
       padding: 3px;
       gap: 3px;
-      overflow-x: auto;
       max-width: 100%;
     }
 
     .code-btn {
       border: none;
       background: transparent;
-      color: var(--color-ink-secondary);
+      color: var(--color-topbar-ink);
       font-size: 13.5px;
       font-weight: 600;
-      padding: 7px 12px;
-      min-height: 36px;
-      border-radius: 7px;
+      padding: 6px 11px;
+      min-height: 34px;
+      border-radius: var(--radius-xs);
       white-space: nowrap;
       transition: background-color var(--transition-fast), color var(--transition-fast);
     }
 
     .code-btn:hover {
-      background: var(--color-muted);
-      color: var(--color-primary);
+      background: rgba(255, 255, 255, 0.16);
     }
 
     .code-btn[aria-pressed="true"] {
-      background: var(--color-primary);
-      color: var(--color-on-primary);
-      box-shadow: var(--shadow-xs);
+      background: var(--color-topbar-pill-active);
+      color: var(--color-topbar-pill-active-ink);
+      font-weight: 700;
     }
 
-    /* Mobile Sticky Status Bar */
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--color-topbar-ink);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color var(--transition-fast);
+    }
+
+    .theme-btn:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
     .mobile-status-bar {
       display: none;
     }
 
-    /* Main Container */
+    /* ===== MAIN CONTAINER ===== */
     .container {
-      max-width: 1280px;
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 24px 20px 64px;
+      padding: 22px 20px 64px;
     }
 
-    /* Exam Header Banner */
-    .exam-banner {
+    /* ===== OFFICIAL SCHOOL EXAM MASTHEAD (Tiêu ngữ đề thi) ===== */
+    .exam-sheet-header {
       background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-top: 4px solid var(--color-primary);
-      border-radius: var(--radius-lg);
-      padding: 20px 24px;
-      margin-bottom: 24px;
-      box-shadow: var(--shadow-xs);
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 20px;
-      flex-wrap: wrap;
+      border: 1px solid var(--color-border-strong);
+      border-radius: var(--radius-sm);
+      padding: 20px 26px 18px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-paper);
     }
 
-    .exam-org {
-      font-size: 12.5px;
+    .masthead-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 16px 28px;
+      align-items: start;
+      padding-bottom: 14px;
+      border-bottom: 3px double var(--color-border-strong);
+    }
+
+    .masthead-left,
+    .masthead-right {
+      text-align: center;
+      font-family: var(--font-serif);
+    }
+
+    .school-name {
+      font-size: 14.5px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--color-accent);
-      margin-bottom: 4px;
-    }
-
-    .exam-heading {
-      margin: 0 0 6px;
-      font-size: 21px;
-      font-weight: 800;
+      letter-spacing: 0.02em;
       color: var(--color-ink);
-      letter-spacing: -0.015em;
-      line-height: 1.3;
+      line-height: 1.38;
     }
 
-    .exam-meta-row {
+    .dept-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--color-primary);
+      margin-top: 2px;
+    }
+
+    .dept-rule {
+      width: 96px;
+      height: 1.5px;
+      background: var(--color-ink);
+      margin: 7px auto 0;
+      opacity: 0.55;
+    }
+
+    .exam-doc-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--color-ink);
+      line-height: 1.35;
+    }
+
+    .exam-doc-year {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--color-ink-secondary);
+      margin-top: 2px;
+    }
+
+    .exam-doc-subject {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--color-primary);
+      margin-top: 2px;
+    }
+
+    .masthead-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      flex-wrap: wrap;
+      padding-top: 12px;
+      font-size: 13.5px;
+      color: var(--color-ink-secondary);
+    }
+
+    .masthead-meta-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 16px;
-      font-size: 13.5px;
-      color: var(--color-ink-muted);
+      gap: 6px 18px;
+      align-items: center;
     }
 
-    .exam-meta-item {
+    .masthead-meta-item {
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
 
-    .exam-code-badge {
+    .exam-code-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid var(--badge-code-border);
+      padding: 4px 12px;
+      border-radius: var(--radius-xs);
       background: var(--color-primary-soft);
-      color: var(--color-primary);
-      border: 1px solid var(--badge-code-border);
-      border-radius: var(--radius-md);
-      padding: 10px 16px;
-      text-align: center;
-      min-width: 132px;
+      font-family: var(--font-sans);
     }
 
-    .exam-code-badge-label {
-      font-size: 11px;
+    .exam-code-box-label {
+      font-size: 12px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--color-ink-muted);
+      color: var(--color-ink-secondary);
     }
 
-    .exam-code-badge-val {
-      font-size: 22px;
+    .exam-code-box-val {
+      font-size: 17px;
       font-weight: 800;
       color: var(--color-primary);
-      line-height: 1.2;
       font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
     }
 
-    /* Two-column Workspace */
+    /* ===== TWO-COLUMN WORKSPACE ===== */
     .workspace {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 320px;
-      gap: 24px;
+      grid-template-columns: minmax(0, 1fr) 310px;
+      gap: 22px;
       align-items: start;
     }
 
-    /* Score Summary Card (shown after submission) */
+    /* ===== SCORE CARD: Phiếu chấm điểm mực đỏ giáo viên ===== */
     .score-card {
       background: var(--color-surface);
-      border: 2px solid var(--color-primary);
-      border-radius: var(--radius-lg);
-      padding: 20px 24px;
-      margin-bottom: 24px;
-      box-shadow: var(--shadow-sm);
+      border: 1.5px solid var(--color-border-strong);
+      border-top: 4px solid var(--color-red-ink);
+      border-radius: var(--radius-sm);
+      padding: 18px 22px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-paper);
     }
 
     .score-card-header {
@@ -412,19 +453,19 @@
       justify-content: space-between;
       gap: 16px;
       flex-wrap: wrap;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--color-border-light);
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--color-border-strong);
     }
 
     .score-title-wrap h2 {
       margin: 0;
-      font-size: 18px;
+      font-size: 17.5px;
       font-weight: 800;
-      color: var(--color-primary);
+      color: var(--color-ink);
     }
 
     .score-title-wrap p {
-      margin: 4px 0 0;
+      margin: 3px 0 0;
       font-size: 13.5px;
       color: var(--color-ink-muted);
     }
@@ -433,48 +474,50 @@
       display: flex;
       align-items: baseline;
       gap: 4px;
-      background: var(--color-primary);
-      color: var(--color-on-primary);
-      padding: 10px 18px;
-      border-radius: var(--radius-md);
+      background: var(--color-danger-bg);
+      color: var(--color-red-ink);
+      border: 2px solid var(--color-red-ink);
+      padding: 8px 16px;
+      border-radius: var(--radius-xs);
       font-variant-numeric: tabular-nums;
     }
 
     .score-total-num {
-      font-size: 30px;
+      font-size: 28px;
       font-weight: 800;
       line-height: 1;
+      font-family: var(--font-serif);
     }
 
     .score-total-max {
       font-size: 14px;
-      opacity: 0.85;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .score-breakdown {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 16px;
+      gap: 10px;
+      margin-top: 14px;
     }
 
     .score-stat {
       background: var(--color-bg);
-      border: 1px solid var(--color-border-light);
-      border-radius: var(--radius-md);
-      padding: 12px 14px;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xs);
+      padding: 11px 13px;
     }
 
     .score-stat-label {
       font-size: 12px;
-      font-weight: 600;
+      font-weight: 700;
+      text-transform: uppercase;
       color: var(--color-ink-muted);
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
 
     .score-stat-value {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
       color: var(--color-ink);
       font-variant-numeric: tabular-nums;
@@ -490,10 +533,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
-      margin-top: 16px;
-      padding-top: 14px;
+      margin-top: 14px;
+      padding-top: 12px;
       border-top: 1px solid var(--color-border-light);
     }
 
@@ -508,9 +551,9 @@
       align-items: center;
       gap: 6px;
       min-height: 40px;
-      padding: 8px 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--color-border);
+      padding: 7px 14px;
+      border-radius: var(--radius-xs);
+      border: 1px solid var(--color-border-strong);
       background: var(--color-surface);
       color: var(--color-ink-secondary);
       font-size: 13.5px;
@@ -529,28 +572,31 @@
       color: var(--color-on-primary);
     }
 
-    /* Section Headers */
+    /* ===== SECTION HEADERS ===== */
     .section-header {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
-      margin: 8px 0 16px;
-      padding-bottom: 10px;
-      border-bottom: 2px solid var(--color-primary);
+      margin: 4px 0 14px;
+      padding: 10px 14px;
+      background: var(--color-surface-subtle);
+      border: 1px solid var(--color-border);
+      border-left: 4px solid var(--color-primary);
+      border-radius: var(--radius-xs);
     }
 
     .section-header.part-2 {
-      margin-top: 36px;
+      margin-top: 30px;
     }
 
     .section-title {
       margin: 0;
-      font-size: 17px;
+      font-size: 15.5px;
       font-weight: 800;
       color: var(--color-primary);
-      letter-spacing: -0.01em;
+      letter-spacing: 0.01em;
     }
 
     .section-desc {
@@ -559,31 +605,31 @@
       color: var(--color-ink-muted);
     }
 
-    /* Question Cards */
+    /* ===== QUESTION CARDS (Tờ câu hỏi đề thi) ===== */
     .q-card {
       background: var(--color-surface);
       border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      padding: 20px 22px;
-      margin-bottom: 16px;
-      box-shadow: var(--shadow-xs);
-      scroll-margin-top: 90px;
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-paper);
+      scroll-margin-top: 86px;
       transition: border-color var(--transition-fast);
     }
 
     .q-card.is-correct {
       border-color: var(--color-success-border);
-      box-shadow: inset 4px 0 0 var(--color-success-border);
+      border-left: 4px solid var(--color-success-border);
     }
 
     .q-card.is-wrong {
       border-color: var(--color-danger-border);
-      box-shadow: inset 4px 0 0 var(--color-danger-border);
+      border-left: 4px solid var(--color-danger-border);
     }
 
     .q-card.is-partial {
       border-color: var(--color-warn-border);
-      box-shadow: inset 4px 0 0 var(--color-warn-border);
+      border-left: 4px solid var(--color-warn-border);
     }
 
     .q-card.hidden-by-filter {
@@ -595,7 +641,7 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 13px;
     }
 
     .q-prompt {
@@ -629,8 +675,8 @@
       color: var(--color-ink-muted);
       background: var(--color-surface-subtle);
       border: 1px solid var(--color-border);
-      padding: 2px 8px;
-      border-radius: 999px;
+      padding: 2px 7px;
+      border-radius: var(--radius-xs);
       white-space: nowrap;
     }
 
@@ -639,8 +685,8 @@
       align-items: center;
       font-size: 12px;
       font-weight: 700;
-      padding: 2px 9px;
-      border-radius: 999px;
+      padding: 2px 8px;
+      border-radius: var(--radius-xs);
       white-space: nowrap;
       font-variant-numeric: tabular-nums;
     }
@@ -663,28 +709,28 @@
       border: 1px solid var(--danger-pill-border);
     }
 
-    /* Part I Options */
+    /* ===== PART I OPTIONS: Kiểu tô tròn phiếu trắc nghiệm ===== */
     .options-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 9px;
+      gap: 8px;
     }
 
     .option-btn {
       display: flex;
       align-items: flex-start;
-      gap: 12px;
+      gap: 11px;
       width: 100%;
       min-height: 46px;
-      padding: 10px 14px;
+      padding: 10px 13px;
       text-align: left;
       background: var(--color-surface);
-      border: 1.5px solid var(--color-border);
-      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xs);
       color: var(--color-ink);
       font-size: 15.5px;
       line-height: 1.5;
-      transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+      transition: background-color var(--transition-fast), border-color var(--transition-fast);
     }
 
     .option-btn:hover:not(:disabled) {
@@ -699,11 +745,11 @@
     .option-key {
       width: 26px;
       height: 26px;
-      border-radius: 6px;
-      border: 1.5px solid var(--color-border);
+      border-radius: 50%;
+      border: 1.5px solid var(--color-border-strong);
       background: var(--color-bg);
       color: var(--color-ink-secondary);
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 700;
       display: flex;
       align-items: center;
@@ -750,28 +796,30 @@
       color: #FFFFFF;
     }
 
-    /* Part II Passage + Statements */
+    /* ===== PART II PASSAGE (Tư liệu Lịch sử kiểu SGK) ===== */
     .passage-box {
       background: var(--passage-bg);
       border: 1px solid var(--passage-border);
-      border-left: 4px solid var(--color-accent);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-bottom: 16px;
+      border-left: 4px solid var(--color-accent-gold);
+      border-radius: var(--radius-xs);
+      padding: 15px 18px;
+      margin-bottom: 14px;
       color: var(--color-ink);
     }
 
     .passage-quote {
       margin: 0;
+      font-family: var(--font-serif);
       font-style: italic;
-      font-size: 15.5px;
+      font-size: 16.5px;
       line-height: 1.72;
       white-space: pre-line;
     }
 
     .passage-source {
-      margin: 10px 0 0;
-      font-size: 13.5px;
+      margin: 9px 0 0;
+      font-family: var(--font-serif);
+      font-size: 14px;
       font-style: normal;
       color: var(--color-ink-muted);
       text-align: right;
@@ -780,17 +828,17 @@
     .tf-list {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
 
     .tf-row {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
-      gap: 12px 16px;
+      gap: 10px 14px;
       align-items: center;
-      padding: 12px 14px;
-      border: 1.5px solid var(--color-border-light);
-      border-radius: var(--radius-md);
+      padding: 11px 13px;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xs);
       background: var(--color-bg);
       transition: border-color var(--transition-fast), background-color var(--transition-fast);
     }
@@ -819,16 +867,16 @@
 
     .tf-controls {
       display: inline-flex;
-      gap: 8px;
+      gap: 7px;
       flex-shrink: 0;
     }
 
     .tf-btn {
-      min-width: 78px;
+      min-width: 76px;
       min-height: 44px;
-      padding: 8px 14px;
-      border-radius: var(--radius-sm);
-      border: 1.5px solid var(--color-border);
+      padding: 8px 13px;
+      border-radius: var(--radius-xs);
+      border: 1.5px solid var(--color-border-strong);
       background: var(--color-surface);
       color: var(--color-ink-secondary);
       font-size: 14px;
@@ -870,11 +918,11 @@
       background: var(--color-surface);
     }
 
-    /* Answer Feedback Box */
+    /* ===== ANSWER FEEDBACK ===== */
     .answer-feedback {
-      margin-top: 14px;
-      padding: 11px 14px;
-      border-radius: var(--radius-sm);
+      margin-top: 12px;
+      padding: 10px 13px;
+      border-radius: var(--radius-xs);
       font-size: 14px;
       font-weight: 600;
       display: flex;
@@ -902,21 +950,32 @@
       border: 1px solid var(--warn-pill-border);
     }
 
-    /* Right Sidebar (Desktop) */
+    /* ===== RIGHT SIDEBAR: Phiếu trả lời trắc nghiệm ===== */
     .sidebar {
       position: sticky;
-      top: 84px;
+      top: 80px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .panel {
       background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      box-shadow: var(--shadow-xs);
+      border: 1px solid var(--color-border-strong);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      box-shadow: var(--shadow-paper);
+    }
+
+    .panel-title {
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid var(--color-border);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--color-primary);
     }
 
     .progress-wrap {
@@ -926,7 +985,7 @@
     .progress-meta {
       display: flex;
       justify-content: space-between;
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 600;
       color: var(--color-ink-secondary);
       margin-bottom: 6px;
@@ -935,15 +994,15 @@
     .progress-track {
       height: 8px;
       background: var(--color-muted);
-      border-radius: 999px;
+      border-radius: var(--radius-xs);
       overflow: hidden;
+      border: 1px solid var(--color-border);
     }
 
     .progress-fill {
       height: 100%;
       background: var(--color-primary);
-      border-radius: 999px;
-      transition: width 220ms ease;
+      transition: width 200ms ease;
     }
 
     .action-stack {
@@ -960,8 +1019,8 @@
       width: 100%;
       min-height: 46px;
       padding: 10px 16px;
-      border: none;
-      border-radius: var(--radius-md);
+      border: 1px solid var(--color-primary);
+      border-radius: var(--radius-xs);
       background: var(--color-primary);
       color: var(--color-on-primary);
       font-size: 15px;
@@ -981,8 +1040,8 @@
       width: 100%;
       min-height: 44px;
       padding: 9px 14px;
-      border: 1.5px solid var(--color-border);
-      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border-strong);
+      border-radius: var(--radius-xs);
       background: var(--color-surface);
       color: var(--color-ink-secondary);
       font-size: 14px;
@@ -1000,29 +1059,32 @@
       font-size: 12px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       color: var(--color-ink-muted);
       margin: 0 0 8px;
     }
 
     .nav-section-label.mt {
       margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--color-border);
     }
 
     .nav-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
-      gap: 6px;
+      gap: 7px;
     }
 
     .nav-grid.part2-grid {
       grid-template-columns: repeat(4, 1fr);
     }
 
+    /* Ô tô trắc nghiệm tròn như phiếu thi */
     .nav-dot {
       min-height: 36px;
-      border-radius: var(--radius-sm);
-      border: 1.5px solid var(--color-border);
+      border-radius: 50%;
+      border: 1.5px solid var(--color-border-strong);
       background: var(--color-surface);
       color: var(--color-ink-secondary);
       font-size: 13px;
@@ -1034,9 +1096,14 @@
       transition: all var(--transition-fast);
     }
 
+    .nav-grid.part2-grid .nav-dot {
+      border-radius: var(--radius-xs);
+    }
+
     .nav-dot:hover {
       border-color: var(--color-primary);
       color: var(--color-primary);
+      background: var(--color-primary-soft);
     }
 
     .nav-dot.done {
@@ -1089,8 +1156,8 @@
     .legend-swatch {
       width: 11px;
       height: 11px;
-      border-radius: 3px;
-      border: 1px solid var(--color-border);
+      border-radius: 50%;
+      border: 1.5px solid var(--color-border-strong);
       background: var(--color-surface);
     }
 
@@ -1103,19 +1170,19 @@
       background: var(--color-success-bg);
       border: 1px solid var(--color-success-border);
       color: var(--color-success);
-      border-radius: var(--radius-lg);
-      padding: 20px;
+      border-radius: var(--radius-sm);
+      padding: 18px;
       text-align: center;
       font-weight: 700;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
-    /* Mobile Drawer Modal for Question Map */
+    /* ===== MOBILE DRAWER & MODAL ===== */
     .drawer-backdrop {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.48);
+      background: rgba(18, 18, 16, 0.55);
       z-index: 90;
     }
 
@@ -1131,9 +1198,10 @@
       max-height: 82vh;
       overflow-y: auto;
       background: var(--color-surface);
-      border-radius: 18px 18px 0 0;
+      border-top: 3px solid var(--color-primary);
+      border-radius: 12px 12px 0 0;
       padding: 18px 18px calc(20px + env(safe-area-inset-bottom));
-      box-shadow: var(--shadow-md);
+      box-shadow: var(--shadow-modal);
     }
 
     .drawer-head {
@@ -1142,21 +1210,22 @@
       justify-content: space-between;
       margin-bottom: 14px;
       padding-bottom: 10px;
-      border-bottom: 1px solid var(--color-border-light);
+      border-bottom: 1px solid var(--color-border);
     }
 
     .drawer-head h3 {
       margin: 0;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 800;
+      text-transform: uppercase;
       color: var(--color-primary);
     }
 
     .drawer-close {
       min-width: 40px;
       min-height: 40px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xs);
+      border: 1px solid var(--color-border-strong);
       background: var(--color-surface-subtle);
       color: var(--color-ink);
       display: inline-flex;
@@ -1164,12 +1233,11 @@
       justify-content: center;
     }
 
-    /* Confirm Modal */
     .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.5);
+      background: rgba(18, 18, 16, 0.56);
       z-index: 100;
       align-items: center;
       justify-content: center;
@@ -1184,15 +1252,16 @@
       width: 100%;
       max-width: 430px;
       background: var(--color-surface);
-      border-radius: var(--radius-lg);
-      padding: 22px;
-      box-shadow: var(--shadow-md);
-      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--color-border-strong);
+      border-top: 4px solid var(--color-primary);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-modal);
     }
 
     .modal-title {
       margin: 0 0 8px;
-      font-size: 18px;
+      font-size: 17.5px;
       font-weight: 800;
       color: var(--color-ink);
     }
@@ -1216,23 +1285,23 @@
       min-width: 110px;
     }
 
-    /* Responsive Breakpoints */
+    /* ===== RESPONSIVE ===== */
     @media (max-width: 1024px) {
       .workspace {
-        grid-template-columns: minmax(0, 1fr) 280px;
-        gap: 18px;
+        grid-template-columns: minmax(0, 1fr) 275px;
+        gap: 16px;
       }
     }
 
     @media (max-width: 767px) {
       .topbar-inner {
-        padding: 10px 14px;
-        gap: 10px;
+        padding: 9px 12px;
+        gap: 8px;
       }
 
       .brand-icon {
-        width: 34px;
-        height: 34px;
+        width: 32px;
+        height: 32px;
       }
 
       .brand-title {
@@ -1273,9 +1342,9 @@
 
       .code-btn {
         flex: 1;
-        padding: 8px 6px;
-        font-size: 13px;
-        min-height: 40px;
+        padding: 8px 4px;
+        font-size: 12.5px;
+        min-height: 38px;
         text-align: center;
       }
 
@@ -1284,15 +1353,16 @@
         align-items: center;
         justify-content: space-between;
         gap: 8px;
-        padding: 8px 14px;
-        background: var(--color-primary-soft);
-        border-top: 1px solid var(--badge-code-border);
+        padding: 8px 12px;
+        background: var(--color-surface);
+        border-top: 1px solid var(--color-border);
+        color: var(--color-ink);
       }
 
       .mobile-stat-left {
         display: flex;
         align-items: center;
-        gap: 10px;
+        gap: 8px;
         min-width: 0;
         font-size: 13px;
         font-weight: 700;
@@ -1310,7 +1380,7 @@
       .mobile-mini-btn {
         min-height: 38px;
         padding: 6px 10px;
-        border-radius: var(--radius-sm);
+        border-radius: var(--radius-xs);
         font-size: 13px;
         font-weight: 700;
         border: 1px solid var(--color-primary);
@@ -1324,24 +1394,34 @@
       }
 
       .container {
-        padding: 14px 12px 48px;
+        padding: 14px 10px 48px;
       }
 
-      .exam-banner {
-        padding: 16px;
+      .exam-sheet-header {
+        padding: 16px 14px;
         margin-bottom: 16px;
       }
 
-      .exam-heading {
-        font-size: 18px;
+      .masthead-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
       }
 
-      .exam-code-badge {
-        width: 100%;
-        display: flex;
-        align-items: center;
+      .school-name, .dept-name {
+        font-size: 13.5px;
+      }
+
+      .exam-doc-title {
+        font-size: 15.5px;
+      }
+
+      .masthead-footer {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .exam-code-box {
         justify-content: space-between;
-        padding: 10px 14px;
       }
 
       .workspace {
@@ -1353,8 +1433,8 @@
       }
 
       .q-card {
-        padding: 16px 14px;
-        scroll-margin-top: 138px;
+        padding: 15px 13px;
+        scroll-margin-top: 136px;
       }
 
       .option-btn {
@@ -1366,7 +1446,7 @@
       .tf-row {
         grid-template-columns: 1fr;
         gap: 10px;
-        padding: 12px;
+        padding: 11px;
       }
 
       .tf-controls {
@@ -1428,21 +1508,31 @@
   </header>
 
   <main class="container">
-    <section class="exam-banner" aria-label="Thông tin đề thi">
-      <div>
-        <div class="exam-org">Trường Cao đẳng Kỹ thuật – Công nghệ Đồng Nai • Khoa Văn hóa</div>
-        <h2 class="exam-heading">Đề Cương Kiểm Tra Cuối Học Kì I — Môn Lịch Sử 11</h2>
-        <div class="exam-meta-row">
-          <span class="exam-meta-item">
+    <section class="exam-sheet-header" aria-label="Tiêu ngữ đề kiểm tra">
+      <div class="masthead-grid">
+        <div class="masthead-left">
+          <div class="school-name">Trường Cao đẳng Kỹ thuật – Công nghệ Đồng Nai</div>
+          <div class="dept-name">Khoa Văn hóa</div>
+          <div class="dept-rule" aria-hidden="true"></div>
+        </div>
+        <div class="masthead-right">
+          <h2 class="exam-doc-title">Đề Cương Kiểm Tra Cuối Học Kì I</h2>
+          <div class="exam-doc-year">Năm học: 2026 – 2027</div>
+          <div class="exam-doc-subject">Môn: Lịch Sử 11</div>
+        </div>
+      </div>
+      <div class="masthead-footer">
+        <div class="masthead-meta-list">
+          <span class="masthead-meta-item">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
             Phần I: 25 câu (3.00đ) &bull; Phần II: 8 câu Đúng/Sai (4.00đ) &bull; Tổng 7.00đ
           </span>
-          <span class="exam-meta-item" id="shuffleNote">Thứ tự đề gốc (Câu 1 → 25, Câu 1 → 8)</span>
+          <span class="masthead-meta-item" id="shuffleNote">Đề gốc — giữ đúng thứ tự Câu 1 → 25 (Phần I) &amp; Câu 1 → 8 (Phần II)</span>
         </div>
-      </div>
-      <div class="exam-code-badge">
-        <div class="exam-code-badge-label">Mã đề đang làm</div>
-        <div class="exam-code-badge-val" id="bannerCodeVal">000</div>
+        <div class="exam-code-box">
+          <span class="exam-code-box-label">Mã đề</span>
+          <span class="exam-code-box-val" id="bannerCodeVal">000</span>
+        </div>
       </div>
     </section>
 
@@ -1470,6 +1560,7 @@
 
       <aside class="sidebar" aria-label="Bảng điều khiển bài làm">
         <div class="panel">
+          <h3 class="panel-title">Nộp bài &amp; Tiến độ</h3>
           <div class="progress-wrap">
             <div class="progress-meta">
               <span>Tiến độ làm bài</span>
@@ -1493,6 +1584,7 @@
         </div>
 
         <div class="panel">
+          <h3 class="panel-title">Phiếu trả lời trắc nghiệm</h3>
           <p class="nav-section-label">Phần I — Trắc nghiệm (25 câu)</p>
           <div class="nav-grid" id="desktopNavPart1"></div>
           <p class="nav-section-label mt">Phần II — Đúng / Sai (8 câu)</p>
@@ -1513,7 +1605,7 @@
   <div class="drawer-backdrop" id="mobileDrawer" aria-hidden="true">
     <div class="drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
       <div class="drawer-head">
-        <h3 id="drawerTitle">Bảng điều hướng nhanh</h3>
+        <h3 id="drawerTitle">Phiếu trả lời trắc nghiệm</h3>
         <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Đóng bảng câu hỏi">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
@@ -1930,9 +2022,9 @@
       const TF_KEYS = ['a', 'b', 'c', 'd'];
       const PART1_POINT_PER_Q = 0.12;
       const PART2_SCORE_TABLE = [0, 0.05, 0.125, 0.25, 0.50];
-      const STORAGE_PREFIX = 'lichsu11_hk1_v1_';
+      const STORAGE_PREFIX = 'lichsu11_hk1_v2_';
       const STORAGE_LAST_CODE = STORAGE_PREFIX + 'last_code';
-      const STORAGE_THEME = STORAGE_PREFIX + 'theme';
+      const STORAGE_THEME = 'lichsu11_hk1_v1_theme';
 
       const ICON_MOON = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
       const ICON_SUN = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
@@ -1995,16 +2087,41 @@
         return arr;
       }
 
-      function getExamOrder(code) {
-        if (code === '000') {
-          return {
-            part1: PART1_BASE.slice(),
-            part2: PART2_BASE.slice()
-          };
-        }
+      function shufflePart1Options(q, code) {
+        const indexed = q.options.map(function (text, idx) {
+          const origKey = OPTION_KEYS[idx];
+          return { text: text, origIdx: idx, isCorrect: origKey === q.answer };
+        });
+        let attempt = 0;
+        let shuffled;
+        do {
+          const seed = hashCodeSeed(code + '_q' + q.id + '_' + attempt, 0x33C3);
+          shuffled = seededShuffle(indexed, seed);
+          attempt++;
+        } while (
+          attempt < 8 &&
+          shuffled.every(function (item, idx) { return item.origIdx === idx; })
+        );
+        const newAnsIdx = shuffled.findIndex(function (item) { return item.isCorrect; });
         return {
-          part1: seededShuffle(PART1_BASE, hashCodeSeed(code, 0x11A1)),
-          part2: seededShuffle(PART2_BASE, hashCodeSeed(code, 0x22B2))
+          id: q.id,
+          question: q.question,
+          options: shuffled.map(function (item) { return item.text; }),
+          answer: OPTION_KEYS[newAnsIdx],
+          origAnswer: q.answer
+        };
+      }
+
+      function getExamOrder(code) {
+        const baseP1 = code === '000'
+          ? PART1_BASE.slice()
+          : seededShuffle(PART1_BASE, hashCodeSeed(code, 0x11A1));
+        const baseP2 = code === '000'
+          ? PART2_BASE.slice()
+          : seededShuffle(PART2_BASE, hashCodeSeed(code, 0x22B2));
+        return {
+          part1: baseP1.map(function (q) { return shufflePart1Options(q, code); }),
+          part2: baseP2
         };
       }
 
@@ -2096,7 +2213,7 @@
       function computeTotals() {
         let p1Correct = 0;
         let p1Answered = 0;
-        PART1_BASE.forEach(function (q) {
+        currentOrder.part1.forEach(function (q) {
           const s = scorePart1Question(q);
           if (s.answered) p1Answered++;
           if (s.isCorrect) p1Correct++;
@@ -2107,7 +2224,7 @@
         let p2Perfect = 0;
         let p2CorrectStmts = 0;
         let p2Score = 0;
-        PART2_BASE.forEach(function (q) {
+        currentOrder.part2.forEach(function (q) {
           const s = scorePart2Question(q);
           if (s.fullyAnswered) p2FullAnswered++;
           if (s.correctCount === 4) p2Perfect++;
@@ -2116,7 +2233,7 @@
         });
 
         const totalScore = p1Score + p2Score;
-        const wrongCount = (PART1_BASE.length - p1Correct) + (PART2_BASE.length - p2Perfect);
+        const wrongCount = (currentOrder.part1.length - p1Correct) + (currentOrder.part2.length - p2Perfect);
 
         return {
           p1Answered: p1Answered,
@@ -2127,7 +2244,7 @@
           p2CorrectStmts: p2CorrectStmts,
           p2Score: p2Score,
           totalAnswered: p1Answered + p2FullAnswered,
-          totalQuestions: PART1_BASE.length + PART2_BASE.length,
+          totalQuestions: currentOrder.part1.length + currentOrder.part2.length,
           totalScore: totalScore,
           wrongCount: wrongCount
         };
@@ -2163,8 +2280,8 @@
         document.getElementById('bannerCodeVal').textContent = currentCode;
         document.getElementById('mobileCodeText').textContent = 'Mã ' + currentCode;
         document.getElementById('shuffleNote').textContent = currentCode === '000'
-          ? 'Đề gốc — giữ đúng thứ tự Câu 1 → 25 (Phần I) & Câu 1 → 8 (Phần II)'
-          : 'Mã ' + currentCode + ' — đã đảo thứ tự câu hỏi trong từng phần (giữ nguyên A/B/C/D và a/b/c/d)';
+          ? 'Đề gốc — giữ thứ tự câu 1 → 25 & 1 → 8 (đã đảo thứ tự phương án A/B/C/D)'
+          : 'Mã ' + currentCode + ' — đã đảo thứ tự câu hỏi và đảo thứ tự phương án A/B/C/D';
       }
 
       function renderScoreCard() {
