@@ -1527,7 +1527,7 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
             Phần I: 25 câu (3.00đ) &bull; Phần II: 8 câu Đúng/Sai (4.00đ) &bull; Tổng 7.00đ
           </span>
-          <span class="masthead-meta-item" id="shuffleNote">Đề gốc — giữ đúng thứ tự Câu 1 → 25 (Phần I) &amp; Câu 1 → 8 (Phần II)</span>
+          <span class="masthead-meta-item" id="shuffleNote">Đề gốc — giữ thứ tự câu 1 → 25 &amp; 1 → 8 (đã đảo A/B/C/D và a/b/c/d)</span>
         </div>
         <div class="exam-code-box">
           <span class="exam-code-box-label">Mã đề</span>
@@ -2022,7 +2022,7 @@
       const TF_KEYS = ['a', 'b', 'c', 'd'];
       const PART1_POINT_PER_Q = 0.12;
       const PART2_SCORE_TABLE = [0, 0.05, 0.125, 0.25, 0.50];
-      const STORAGE_PREFIX = 'lichsu11_hk1_v2_';
+      const STORAGE_PREFIX = 'lichsu11_hk1_v3_';
       const STORAGE_LAST_CODE = STORAGE_PREFIX + 'last_code';
       const STORAGE_THEME = 'lichsu11_hk1_v1_theme';
 
@@ -2112,6 +2112,30 @@
         };
       }
 
+      function shufflePart2Statements(q, code) {
+        const indexed = q.statements.map(function (text, idx) {
+          return { text: text, origIdx: idx, ans: q.answers[idx] };
+        });
+        let attempt = 0;
+        let shuffled;
+        do {
+          const seed = hashCodeSeed(code + '_p2q' + q.id + '_' + attempt, 0x44D4);
+          shuffled = seededShuffle(indexed, seed);
+          attempt++;
+        } while (
+          attempt < 8 &&
+          shuffled.every(function (item, idx) { return item.origIdx === idx; })
+        );
+        return {
+          id: q.id,
+          lead: q.lead,
+          passage: q.passage,
+          source: q.source,
+          statements: shuffled.map(function (item) { return item.text; }),
+          answers: shuffled.map(function (item) { return item.ans; })
+        };
+      }
+
       function getExamOrder(code) {
         const baseP1 = code === '000'
           ? PART1_BASE.slice()
@@ -2121,7 +2145,7 @@
           : seededShuffle(PART2_BASE, hashCodeSeed(code, 0x22B2));
         return {
           part1: baseP1.map(function (q) { return shufflePart1Options(q, code); }),
-          part2: baseP2
+          part2: baseP2.map(function (q) { return shufflePart2Statements(q, code); })
         };
       }
 
@@ -2280,8 +2304,8 @@
         document.getElementById('bannerCodeVal').textContent = currentCode;
         document.getElementById('mobileCodeText').textContent = 'Mã ' + currentCode;
         document.getElementById('shuffleNote').textContent = currentCode === '000'
-          ? 'Đề gốc — giữ thứ tự câu 1 → 25 & 1 → 8 (đã đảo thứ tự phương án A/B/C/D)'
-          : 'Mã ' + currentCode + ' — đã đảo thứ tự câu hỏi và đảo thứ tự phương án A/B/C/D';
+          ? 'Đề gốc — giữ thứ tự câu 1 → 25 & 1 → 8 (đã đảo phương án A/B/C/D và ý a/b/c/d)'
+          : 'Mã ' + currentCode + ' — đã đảo thứ tự câu hỏi, phương án A/B/C/D và ý a/b/c/d';
       }
 
       function renderScoreCard() {
